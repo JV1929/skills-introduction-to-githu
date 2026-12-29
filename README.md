@@ -2,6 +2,12 @@
 
 _Get started using GitHub in less than an hour._
 
+## ¿Qué es esto?
+
+Este repositorio es una guía interactiva para aprender a usar GitHub; no es un programa que tengas que instalar. Te acompaña paso a paso mientras practicas con un proyecto de ejemplo: crear una rama para trabajar sin cambiar el proyecto principal, guardar un cambio (un *commit*), proponerlo mediante una solicitud de incorporación de cambios (*pull request*) y, por último, incorporarlo al proyecto.
+
+No necesitas experiencia previa. Para empezar, haz clic en **Copy Exercise** más abajo y sigue las instrucciones. GitHub te guiará con comentarios automáticos a medida que completes cada paso.
+
 ## Welcome
 
 People use GitHub to build some of the most advanced technologies in the world. Whether you’re visualizing data or building a new game, there’s a whole community and set of tools on GitHub that can help you do it even better. GitHub Skills’ “Introduction to GitHub” exercise guides you through everything you need to start contributing in less than an hour.
